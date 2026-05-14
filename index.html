@@ -1,11 +1,63 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>portfolio de Sokhna Bassa Dienne</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Portfolio de Sokhna Bassa Dienne - Développeuse Full Stack">
+    <title>Sokhna Bassa Dienne | Développeuse Full Stack</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; }
+        .nav-link-active::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #eb25c0;
+            border-radius: 2px;
+        }
+        @keyframes fadeUp {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-up {
+            animation: fadeUp 0.6s ease forwards;
+        }
+        .typing-cursor::after {
+            content: '|';
+            animation: blink 1s step-end infinite;
+            margin-left: 2px;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+        .section-transition {
+            transition: all 0.5s ease;
+        }
+        @media (max-width: 768px) {
+            .mobile-menu-open { overflow: hidden; }
+        }
+    </style>
 </head>
-<body>
-    
-</body>
-</html>
+<body class="bg-white text-gray-800 antialiased">
+    <header id="header" class="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-md shadow-sm z-50 transition-all duration-300 py-4">
+        <div class="container mx-auto px-5 lg:px-8 flex justify-between items-center">
+            <a href="#home" class="text-2xl font-extrabold text-gray-800 tracking-tight">SBD<span class="text-pink-500">#</span></a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="nav-item relative font-medium text-gray-700 hover:text-pink-500 transition py-1">Accueil</a>
+                <a href="#about" class="nav-item relative font-medium text-gray-700 hover:text-pink-500 transition py-1">À propos</a>
+                <a href="#skills" class="nav-item relative font-medium text-gray-700 hover:text-pink-500 transition py-1">Compétences</a>
+                <a href="#education" class="nav-item relative font-medium text-gray-700 hover:text-pink-500 transition py-1">Formation</a>
+                <a href="#projects" class="nav-item relative font-medium text-gray-700 hover:text-pink-500 transition py-1">Projets</a>
+                <a href="#contact" class="nav-item relative font-medium text-gray-700 hover:text-pink-500 transition py-1">Contact</a>
+            </nav>
+            <button id="menuBtn" class="md:hidden text-gray-700 text-2xl focus:outline-none z-50">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
