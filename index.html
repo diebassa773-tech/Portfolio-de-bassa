@@ -54,6 +54,7 @@
                 <a href="#about" class="nav-item relative font-medium text-gray-700 hover:text-pink-500 transition py-1">À propos</a>
                 <a href="#skills" class="nav-item relative font-medium text-gray-700 hover:text-pink-500 transition py-1">Compétences</a>
                 <a href="#education" class="nav-item relative font-medium text-gray-700 hover:text-pink-500 transition py-1">Formation</a>
+                <a href="#Experience" class="nav-item relative font-medium text-gray-700 hover:text-pink-500 transition py-1">Experience</a>    
                 <a href="#projects" class="nav-item relative font-medium text-gray-700 hover:text-pink-500 transition py-1">Projets</a>
                 <a href="#contact" class="nav-item relative font-medium text-gray-700 hover:text-pink-500 transition py-1">Contact</a>
             </nav>
@@ -66,6 +67,7 @@
             <a href="#about" class="mobile-link text-gray-800 font-semibold text-lg hover:text-pink-500">À propos</a>
             <a href="#skills" class="mobile-link text-gray-800 font-semibold text-lg hover:text-pink-500">Compétences</a>
             <a href="#education" class="mobile-link text-gray-800 font-semibold text-lg hover:text-pink-500">Formation</a>
+            <a href="#Experience" class="mobile-link text-gray-800 font-semibold text-lg hover:text-pink-500">Experience</a>
             <a href="#projects" class="mobile-link text-gray-800 font-semibold text-lg hover:text-pink-500">Projets</a>
             <a href="#contact" class="mobile-link text-gray-800 font-semibold text-lg hover:text-pink-500">Contact</a>
         </div>
@@ -96,9 +98,9 @@
                         </div>
                     </div>
                     <div class="flex-1 flex justify-center">
-                        <div class="w-64 h-64 md:w-80 md:h-80 rounded-full bg-gradient-to-tr from-pink-500 to-red-800 flex items-center justify-center shadow-2xl border-4 border-white">
-                            <span class="text-6xl font-bold text-white drop-shadow-md">SBD</span>
-                        </div>
+                        <div class="w-64 h-64 md:w-80 md:h-80 rounded-full bg-gradient-to-tr from-pink-500 to-purple-800 flex items-center justify-center border-8 border-white shadow-[0_0_40px_rgba(236,72,153,0.7)]">
+                       <span class="text-6xl font-bold text-white drop-shadow-md">SBD</span>
+                      </div>
                     </div>
                 </div>
             </div>
@@ -218,6 +220,58 @@
                     </p>
 
                 </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="experience" class="py-20 bg-gray-50">
+
+    <div class="container mx-auto px-5 lg:px-8">
+
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-14 relative 
+        after:content-[''] after:absolute after:w-20 after:h-1 
+        after:bg-pink-500 after:bottom-[-12px] after:left-1/2 
+        after:-translate-x-1/2 after:rounded-full">
+
+            Expérience Professionnelle
+
+        </h2>
+
+        <div class="max-w-4xl mx-auto">
+
+            <div class="bg-white p-8 rounded-3xl 
+            shadow-[0_0_30px_rgba(236,72,153,0.15)] 
+            hover:shadow-[0_0_50px_rgba(236,72,153,0.30)] 
+            transition-all duration-500 border border-pink-100">
+
+                <div class="flex flex-col md:flex-row 
+                md:justify-between md:items-center mb-4">
+
+                    <div>
+
+                        <h3 class="text-2xl font-bold text-gray-800">
+                            Stage en Service Digital
+                        </h3>
+
+                        <p class="text-pink-600 font-semibold">
+                            Sonatel
+                        </p>
+
+                    </div>
+
+                    <span class="text-sm text-gray-500 mt-2 md:mt-0">
+                        Juin 2025 - Août 2025
+                    </span>
+
+                </div>
+
+                <p class="text-gray-600 leading-relaxed">
+                     participation aux activités liées aux services numériques et à l’accompagnement de solutions digitales.
+                </p>
 
             </div>
 
@@ -450,5 +504,90 @@
 
 </section>
  </main>
+<footer class="bg-gray-900 text-white py-8 mt-4">
+        <div class="container mx-auto px-5 text-center">
+            <div class="mb-4"><span class="text-2xl font-bold">Sokhna Bassa Dienne</span><p class="text-gray-400 text-sm mt-1">Développeuse Full Stack</p></div>
+            <div class="flex flex-wrap justify-center gap-6 text-gray-300 text-sm mb-6">
+                <a href="#home" class="hover:text-white transition">Accueil</a>
+                <a href="#about" class="hover:text-white transition">À propos</a>
+                <a href="#skills" class="hover:text-white transition">Compétences</a>
+                <a href="#education" class="hover:text-white transition">Formation</a>
+                <a href="#Experience" class="hover:text-white transition">Experience</a>
+                <a href="#projects" class="hover:text-white transition">Projets</a>
+                <a href="#contact" class="hover:text-white transition">Contact</a>
+            </div>
+            <p class="text-gray-500 text-sm">&copy; 2025 Sokhna Bassa Dienne. Tous droits réservés.</p>
+        </div>
+    </footer>
 
+    <script>
+        (function() {
+            // Mobile menu
+            const menuBtn = document.getElementById('menuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const overlay = document.getElementById('overlay');
+            const header = document.getElementById('header');
+            function closeMobileMenu() {
+                if(mobileMenu && overlay) { mobileMenu.classList.add('-translate-x-full'); overlay.classList.add('hidden'); document.body.classList.remove('overflow-hidden'); }
+            }
+            function openMobileMenu() {
+                if(mobileMenu && overlay) { mobileMenu.classList.remove('-translate-x-full'); overlay.classList.remove('hidden'); document.body.classList.add('overflow-hidden'); }
+            }
+            if(menuBtn && mobileMenu && overlay) {
+                menuBtn.addEventListener('click', (e) => { e.stopPropagation(); if(mobileMenu.classList.contains('-translate-x-full')) openMobileMenu(); else closeMobileMenu(); });
+                overlay.addEventListener('click', closeMobileMenu);
+                document.querySelectorAll('.mobile-link').forEach(link => link.addEventListener('click', closeMobileMenu));
+            }
+            // Navbar scroll + active link
+            window.addEventListener('scroll', () => {
+                if(window.scrollY > 30) header.classList.add('shadow-md', 'py-2'); else header.classList.remove('shadow-md', 'py-2');
+                let currentId = '';
+                const scrollPos = window.scrollY + 120;
+                document.querySelectorAll('section[id]').forEach(section => {
+                    if(scrollPos >= section.offsetTop && scrollPos < section.offsetTop + section.offsetHeight) currentId = section.getAttribute('id');
+                });
+                document.querySelectorAll('.nav-item, .mobile-link').forEach(link => {
+                    const href = link.getAttribute('href');
+                    if(href && href === `#${currentId}`) { link.classList.add('text-blue-600', 'font-semibold'); } 
+                    else { link.classList.remove('text-blue-600'); if(!link.classList.contains('mobile-link')) link.classList.add('text-gray-700'); }
+                });
+            });
+            // Typing effect
+            const roleEl = document.getElementById('dynamicRole');
+            if(roleEl) {
+                const roles = ['Développeuse Full Stack', 'Spécialiste Frontend', 'Créatrice d’applications web', 'Passionnée de code'];
+                let idx = 0, charIdx = 0, isDeleting = false;
+                function typeEffect() {
+                    const current = roles[idx];
+                    if(isDeleting) { roleEl.textContent = current.substring(0, charIdx-1); charIdx--; } 
+                    else { roleEl.textContent = current.substring(0, charIdx+1); charIdx++; }
+                    if(!isDeleting && charIdx === current.length) { isDeleting = true; setTimeout(typeEffect, 2000); return; }
+                    else if(isDeleting && charIdx === 0) { isDeleting = false; idx = (idx+1)%roles.length; }
+                    setTimeout(typeEffect, isDeleting ? 50 : 100);
+                }
+                setTimeout(typeEffect, 300);
+            }
+            // Simple contact simulation (no real email)
+            const fakeBtn = document.getElementById('fakeSendBtn');
+            if(fakeBtn) {
+                fakeBtn.addEventListener('click', () => {
+                    const name = document.getElementById('dummyName')?.value.trim() || '';
+                    const email = document.getElementById('dummyEmail')?.value.trim() || '';
+                    const subject = document.getElementById('dummySubject')?.value.trim() || '';
+                    const msg = document.getElementById('dummyMsg')?.value.trim() || '';
+                    if(!name || !email || !subject || !msg) alert('Veuillez remplir tous les champs (simulation).');
+                    else if(!email.includes('@')) alert('Adresse email invalide (simulation).');
+                    else { alert('✅ Message reçu ! (démonstration - aucun email réel envoyé)'); document.getElementById('dummyContactForm')?.reset(); }
+                });
+            }
+            // Reveal animation
+            const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if(entry.isIntersecting) { entry.target.style.opacity = '1'; entry.target.style.transform = 'translateY(0px)'; } }); }, { threshold: 0.1 });
+            document.querySelectorAll('section').forEach(section => { section.style.opacity = '0'; section.style.transform = 'translateY(20px)'; section.style.transition = 'opacity 0.5s ease, transform 0.5s ease'; observer.observe(section); });
+            setTimeout(() => { document.querySelectorAll('section').forEach(s => { s.style.opacity = '1'; s.style.transform = 'translateY(0)'; }); }, 200);
+            // Set active home initially
+            document.querySelector('.nav-item[href="#home"]')?.classList.add('text-blue-600');
+        })();
+    </script>
+</body>
+</html>
 
